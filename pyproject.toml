@@ -1,0 +1,13 @@
+[project]
+name = "ai-nn"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "keras>=3.14.1",
+    "matplotlib>=3.10.9",
+    "scikit-learn>=1.9.0",
+    "tensorflow>=2.21.0",
+    "torch>=2.12.0",
+]
